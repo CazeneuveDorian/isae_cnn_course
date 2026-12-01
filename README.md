@@ -2,9 +2,9 @@
 
 ## Introduction
 
-This repository contains the code and documentation of a "Introduction to CNNs" given at ISAE-SUPAERO on November 18th 2025
+This repository contains the code and documentation of a "Introduction to CNNs" given at ISAE-SUPAERO on December 2nd 2026
 
-The introduction slides can be accessed at [this URL website](https://fchouteau.github.io/isae-intro-to-cnns). 
+The introduction slides can be accessed at [this URL website](https://github.com/CazeneuveDorian/isae_cnn_course). 
 
 It is recommended to read it first as it contains the necessary information to run this from scratch.
 
@@ -28,6 +28,6 @@ Check [this tutorial](https://colab.research.google.com/github/ga642381/ML2021-S
 
 No support is guaranteed by the authors beyond the hands-on session.
 
-This hands-on session was created by Florient Chouteau and Matthieu Le Goff.
+This hands-on session was created by Dorian Cazeneuve and Matthieu Le Goff.
 
 See [`licence.md`](./licence.md) for licence information.
